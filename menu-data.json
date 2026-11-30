@@ -10472,6 +10472,23 @@
       "testoLibero": "",
       "prezzo": 32,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-06_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mnsq9hynqk0",
+          "mo1zvr87ez2",
+          "mohaxdaa2wx"
+        ],
+        "primo": [],
+        "secondo": [],
+        "contorno": [],
+        "dolce": []
+      },
+      "testoLibero": "",
+      "prezzo": null,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -11518,6 +11535,18 @@
     },
     "2026-11-16_cena": {
       "gruppi": []
+    },
+    "2026-12-02_pranzo": {
+      "gruppi": []
+    },
+    "2026-12-02_cena": {
+      "gruppi": []
+    },
+    "2026-12-06_pranzo": {
+      "gruppi": []
+    },
+    "2026-12-06_cena": {
+      "gruppi": []
     }
   },
   "noteGiorno": {},
@@ -11867,70 +11896,5 @@
     ]
   },
   "tavoli": {},
-  "importPending": [
-    {
-      "data": "2026-12-16",
-      "servizio": "pranzo",
-      "prezzo": 35,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino ricotta, noci e miele",
-          "stato": "match",
-          "matchId": "mo1zvr87ez2"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Affettati misti",
-          "stato": "incerto",
-          "suggestedMatchId": "mohaxdaa2wx",
-          "nota": "Scritto 'AFFETTATI MISTI', simile a 'Formaggi misti' o selezione salumi"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Formaggi pecorini",
-          "stato": "incerto",
-          "suggestedMatchId": "mo1w8xtm5r2",
-          "nota": "Scritto 'FORMAGGI PECORINI', simile a piatti formaggi esistenti"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tonno del Chianti",
-          "stato": "match",
-          "matchId": "mnsq9hynmjr"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù bianco",
-          "stato": "match",
-          "matchId": "mo1waims7of"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Filetto di maiale in crosta di pane",
-          "stato": "match",
-          "matchId": "mnsq9hyncpy"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate alla fattoressa",
-          "stato": "match",
-          "matchId": "mnsq9hynoka"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Cantucci e vin santo",
-          "stato": "match",
-          "matchId": "mnsq9hynzar"
-        }
-      ],
-      "nota_generale": "Pagina domenica 16 dicembre pranzo: elenco piatti e prezzo associati al gruppo 'Michelangelo' (deg. rif. 245186, referente Daniela). Menù scritto per un gruppo — verifica se va sul sito. Inoltre c'è menzione di 'NO REPOSO' per un'altra prenotazione (Natella), 'REPOSO' compare anche nell'elenco piatti stesso come possibile voce di un secondo (da verificare, ambiguo)."
-    }
-  ]
+  "importPending": []
 }
