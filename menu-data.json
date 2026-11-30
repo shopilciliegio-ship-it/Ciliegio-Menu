@@ -10274,6 +10274,178 @@
       "testoLibero": "",
       "prezzo": 36,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-01_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo68jqekj3x"
+        ],
+        "primo": [
+          "mnsq9hynnla"
+        ],
+        "secondo": [
+          "mnsq9hyncpy"
+        ],
+        "contorno": [
+          "mnsq9hyn657"
+        ],
+        "dolce": [
+          "mnsq9hyntti"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-02_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hynqk0",
+          "mo1w8xtm5r2",
+          "mnsq9hyneqw",
+          "mnsq9hymtkv",
+          "mnsq9hyn3m5"
+        ],
+        "primo": [
+          "mnsq9hyns1x",
+          "mnsq9hynm5u"
+        ],
+        "secondo": [
+          "mnsq9hynxjy"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynj2g"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 35,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-03_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo68jqekj3x"
+        ],
+        "primo": [
+          "mo67h4xg40w"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-04_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo68jqekj3x"
+        ],
+        "primo": [
+          "mrkoxuy1xx0"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-04_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hynqk0",
+          "mnsq9hyno6u",
+          "mnsq9hynkaz",
+          "mnsq9hyn6l4",
+          "mohaxdaa2wx"
+        ],
+        "primo": [
+          "mp33p0xskfv"
+        ],
+        "secondo": [
+          "mnsq9hynuo1"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mnsq9hynj2g"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-05_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mtsf6egwmnf",
+          "mo1w7cixvs7",
+          "mnsq9hyngse",
+          "mnsq9hyn6l4"
+        ],
+        "primo": [
+          "mnsq9hynyof",
+          "mq55rnu6dtj"
+        ],
+        "secondo": [
+          "mnsq9hyndcd"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 36,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-05_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hymfot",
+          "mnsq9hynuwh",
+          "mnsq9hynxmp",
+          "mnsq9hynqk0",
+          "mnsq9hynkaz"
+        ],
+        "primo": [
+          "mq55rnu6dtj"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -11670,388 +11842,6 @@
   },
   "tavoli": {},
   "importPending": [
-    {
-      "data": "2026-12-01",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto toscano",
-          "stato": "match",
-          "matchId": "mo68jqekj3x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pappardelle al ragù di anatra",
-          "stato": "match",
-          "matchId": "mnsq9hynnla"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Filetto di maiale in crosta di pane",
-          "stato": "match",
-          "matchId": "mnsq9hyncpy"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Sformato di stagione",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn657",
-          "nota": "Scritto 'SFORTATO DI STAGIONE', interpretato come 'Sformato di stagione'; nel database c'è 'Sformato di verdure', potrebbe essere quello"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Pinolata alla crema",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyntti",
-          "nota": "Scritto 'PINOLATA ALLA CRETA', letto come 'alla crema' per somiglianza col piatto esistente"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-02",
-      "servizio": "pranzo",
-      "prezzo": 35,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Selezione salumi locali",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'SELEZ. SALUMI LOCALI', simile a 'Selezione di salumi toscani'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Selezione formaggi con miele o marmellata",
-          "stato": "incerto",
-          "suggestedMatchId": "mo1w8xtm5r2",
-          "nota": "Scritto 'SELEZ. FORMAGGI CON MIELE O MARMELLATE', simile a 'Formaggi Pecorini con Marmellata e/o Miele'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino cavolo nero e pancetta",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hymtkv",
-          "nota": "Scritto 'CROSTINO', nel database esiste 'Crostone con cavolo nero e pancetta', potrebbe essere lo stesso con nome leggermente diverso"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostone lenticchie e lardo",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn3m5",
-          "nota": "Scritto 'CROSTONE LENTICCHIE E LARDO', nel database esiste 'Crostone con lenticchie e rigatino', ingrediente diverso (lardo vs rigatino)"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pappardelle al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mnsq9hyns1x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Tortiglioni salsiccia, zucca gialla e pecorino",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynm5u",
-          "nota": "Scritto 'TORTIGLIONI SALSICCIA, ZUCCA GIALLA E PECORINO', nel db c'è 'Pasta con salsiccia, zucca e pecorino' senza specificare tortiglioni, entrambe le opzioni di primo erano scritte"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Capocollo al forno ripieno salsiccia e castagne",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynxjy",
-          "nota": "Scritto 'CAPOCOLLO AL FORNO RIPIENO SALSICCIA E CASTAGNE', simile a 'Capocollo ripieno con salsiccia e castagne'"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Mousse di ricotta al cioccolato su granella di cantucci",
-          "stato": "match",
-          "matchId": "mnsq9hynj2g"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-03",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto toscano",
-          "stato": "match",
-          "matchId": "mo68jqekj3x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pasta fresca al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mo67h4xg40w"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-04",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto toscano",
-          "stato": "match",
-          "matchId": "mo68jqekj3x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pasta fresca al ragù bianco toscano",
-          "stato": "incerto",
-          "suggestedMatchId": "mrkoxuy1xx0",
-          "nota": "Scritto 'PASTA FRESCA AL RAGÒ BIANCO TOSCANO', simile a 'Pappardelle al ragù bianco' o 'Tagliatelle al ragù bianco'"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-04",
-      "servizio": "cena",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Selezione di affettati locali",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'SELEZ. AFFETTATI LOCALI', simile a 'Selezione di salumi toscani'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Selezione formaggi pecorini",
-          "stato": "incerto",
-          "suggestedMatchId": "mo1w8xtm5r2",
-          "nota": "Scritto 'SELEZ. FORMAGGI PECORINI', simile a 'Formaggi Pecorini con Marmellata e/o Miele' o 'Formaggi pecorini con cipolle'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di pappa al pomodoro",
-          "stato": "match",
-          "matchId": "mnsq9hyno6u"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino miele, pecorino e gota",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynkaz",
-          "nota": "Scritto 'CROSTINO MIELE, PECORINO E GOTA', nel db c'è 'Crostino con gota, pecorino e miele', stessi ingredienti"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polenta ripiena salsiccia e scamorza",
-          "stato": "match",
-          "matchId": "mnsq9hyn6l4"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù di cortile",
-          "stato": "match",
-          "matchId": "mp33p0xskfv"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Coscio di maiale arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynuo1"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate sabbiate",
-          "stato": "match",
-          "matchId": "mnsq9hynelb"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Mousse di ricotta al cioccolato su granella di cantucci",
-          "stato": "match",
-          "matchId": "mnsq9hynj2g"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-05",
-      "servizio": "cena",
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino miele, pecorino, pere e noci",
-          "stato": "match",
-          "matchId": "mtsf6egwmnf"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostone cavolo nero e pancetta",
-          "stato": "match",
-          "matchId": "mo1w7cixvs7"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polenta ripiena scamorza e salsiccia",
-          "stato": "match",
-          "matchId": "mnsq9hyn6l4"
-        },
-        {
-          "portata": "primo",
-          "nome": "Lasagne con zucca gialla e scamorza",
-          "stato": "match",
-          "matchId": "mnsq9hynyof"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici crema di porri, briciole e guanciale",
-          "stato": "match",
-          "matchId": "mq55rnu6dtj"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo con lardo e pecorino",
-          "stato": "match",
-          "matchId": "mnsq9hyndcd"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ],
-      "prezzo": 36,
-      "nota_generale": "Pagina sabato 5 dicembre cena con molte prenotazioni/gruppi (Cantonuovo, Anna Trisciani, Romano Mauro, ecc.) e note come 'SALA GRANDE', caparre, 'NO DOLCE NO PICI' per un gruppo specifico; secondo le regole il menù con elenco piatti e prezzo finale va comunque incluso come menù del sito, flaggato."
-    },
-    {
-      "data": "2026-12-05",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Battuta di manzo con maionese all'aglio",
-          "stato": "match",
-          "matchId": "mnsq9hymfot"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Torta salata salsiccia e cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hynuwh"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polenta ripiena cavolo nero e pancetta",
-          "stato": "match",
-          "matchId": "mnsq9hynxmp"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Affettati locali",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'AFFETTATI LOCALI', simile a 'Selezione di salumi toscani'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino gota, pecorino e miele",
-          "stato": "match",
-          "matchId": "mnsq9hynkaz"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici briciole, crema di porri e guanciale",
-          "stato": "match",
-          "matchId": "mq55rnu6dtj"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ],
-      "nota_generale": "Pagina sabato 5 dicembre pranzo con prenotazioni e gruppo (sig.ra Montagni, un celiaco possibile risotto) e un menù con prezzo €32,00 — incluso come menù del sito, flaggato per il gruppo presente sulla stessa pagina."
-    },
     {
       "data": "2026-12-16",
       "servizio": "pranzo",
