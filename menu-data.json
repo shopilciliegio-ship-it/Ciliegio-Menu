@@ -10479,15 +10479,25 @@
           "mnsq9hyneqw",
           "mnsq9hynqk0",
           "mo1zvr87ez2",
-          "mohaxdaa2wx"
+          "mohaxdaa2wx",
+          "mnsq9hynmjr"
         ],
-        "primo": [],
-        "secondo": [],
-        "contorno": [],
-        "dolce": []
+        "primo": [
+          "mo1waims7of"
+        ],
+        "secondo": [
+          "mnsq9hynxxp",
+          "mnsq9hyncpy"
+        ],
+        "contorno": [
+          "mnsq9hynoka"
+        ],
+        "dolce": [
+          "mnsq9hynzar"
+        ]
       },
       "testoLibero": "",
-      "prezzo": null,
+      "prezzo": 35,
       "nomeSpecifico": "Menù del Sito"
     }
   },
