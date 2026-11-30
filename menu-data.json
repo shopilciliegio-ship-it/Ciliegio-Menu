@@ -10446,6 +10446,32 @@
       "testoLibero": "",
       "prezzo": 32,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-06_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1yfczjr82",
+          "mnsq9hymfot",
+          "mnsq9hynxni",
+          "mnsq9hynh2h",
+          "mnsq9hyngse"
+        ],
+        "primo": [
+          "mnsq9hyngl1"
+        ],
+        "secondo": [
+          "mnsq9hynlgw"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -11905,70 +11931,6 @@
         }
       ],
       "nota_generale": "Pagina domenica 16 dicembre pranzo: elenco piatti e prezzo associati al gruppo 'Michelangelo' (deg. rif. 245186, referente Daniela). Menù scritto per un gruppo — verifica se va sul sito. Inoltre c'è menzione di 'NO REPOSO' per un'altra prenotazione (Natella), 'REPOSO' compare anche nell'elenco piatti stesso come possibile voce di un secondo (da verificare, ambiguo)."
-    },
-    {
-      "data": "2026-12-06",
-      "servizio": "cena",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Prosciutto crudo",
-          "stato": "match",
-          "matchId": "mo1yfczjr82"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Battuta di manzo con maionese all'aglio",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hymfot",
-          "nota": "Scritto 'BATTUTA DI MANZO CON MAIONESE ALL'AGLIO', esiste anche variante generica 'Battuta di manzo con maionese'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con salsiccia e ricotta ed erbette",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynxni",
-          "nota": "Scritto 'CROSTINO CON SALSICCIA E RICOTTA ED ERBETTE', simile a 'Crostino con salsiccia, ricotta ed erbe aromatiche'"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con crema di ceci e scorza di limone",
-          "stato": "match",
-          "matchId": "mnsq9hynh2h"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici cacio e pepe",
-          "stato": "match",
-          "matchId": "mnsq9hyngl1"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Stracotto toscano con salsa al Chianti",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynlgw",
-          "nota": "Scritto 'STRACOTTO DI MANZO', simile a 'Stracotto toscano con salsa al Chianti'"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate sabbiate",
-          "stato": "match",
-          "matchId": "mnsq9hynelb"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
     }
   ]
 }
