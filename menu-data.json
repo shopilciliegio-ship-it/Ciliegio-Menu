@@ -1938,6 +1938,13 @@
       "portata": "antipasto",
       "extra": 0,
       "note": ""
+    },
+    {
+      "id": "mxcdpyq9skn",
+      "nome": "Arrosto misto con salsiccia, costoleccio, pollo e tagliata di manzo",
+      "portata": "secondo",
+      "extra": 0,
+      "note": ""
     }
   ],
   "menu": {
@@ -10499,6 +10506,191 @@
       "testoLibero": "",
       "prezzo": 35,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-07_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1xei4h6yo"
+        ],
+        "primo": [
+          "mo67h4xg40w"
+        ],
+        "secondo": [
+          "mnsq9hynxxp",
+          "mxcdpyq9skn"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-07_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1xei4h6yo"
+        ],
+        "primo": [
+          "mnsq9hynyof"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hync5b"
+        ],
+        "dolce": [
+          "mnsq9hyn5co"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-08_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1xei4h6yo"
+        ],
+        "primo": [
+          "mnsq9hynyof",
+          "mtsf39qhpou"
+        ],
+        "secondo": [
+          "mnsq9hynlgw"
+        ],
+        "contorno": [
+          "mnsq9hync5b"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 35,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-09_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1xei4h6yo"
+        ],
+        "primo": [
+          "mo68pp64giu"
+        ],
+        "secondo": [
+          "mnsq9hyn0ay"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-09_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo68jqekj3x"
+        ],
+        "primo": [
+          "mp6qq1hc6f9"
+        ],
+        "secondo": [],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 35,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-10_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hymtkv",
+          "mnsq9hynyjk",
+          "mnsq9hynmjr",
+          "mnsq9hyno6u",
+          "mnsq9hyn6l4"
+        ],
+        "primo": [
+          "mnsq9hynm5u"
+        ],
+        "secondo": [
+          "mnsq9hynlgw"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mnsq9hynj2g"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-10_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1xei4h6yo"
+        ],
+        "primo": [
+          "mo67h4xg40w"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-11_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo1zvr87ez2",
+          "mnsq9hynh2h",
+          "mnsq9hyn5zs",
+          "mnsq9hynmjr",
+          "mnsq9hymuqe"
+        ],
+        "primo": [
+          "mujyqw4dohy"
+        ],
+        "secondo": [
+          "mnsq9hynxg3"
+        ],
+        "contorno": [
+          "mnsq9hynayz",
+          "mnsq9hyn657"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 34,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -11837,7 +12029,8 @@
     "mwjb3t8povx": "Risotto with Yellow Squash and Sausage",
     "mwjclhz33mf": "Risotto with Yellow Squash and Pecorino Cheese",
     "mws6xqn85an": "Fresh pasta with a cream sauce made from leeks and potatoes, breadcrumbs, and crispy guanciale",
-    "mws6xqnwqhg": "Beef tartare with mayonnaise"
+    "mws6xqnwqhg": "Beef tartare with mayonnaise",
+    "mxcdpyq9skn": "Mixed roast with sausage, spare ribs, chicken and sliced beef"
   },
   "cartaDelGiorno": {
     "2026-05-31": [
@@ -11906,370 +12099,5 @@
     ]
   },
   "tavoli": {},
-  "importPending": [
-    {
-      "data": "2026-12-07",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto del Ciliegio",
-          "stato": "match",
-          "matchId": "mo1xei4h6yo"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pasta fresca al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mo67h4xg40w"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Peposo",
-          "stato": "match",
-          "matchId": "mnsq9hynxxp"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Crostata alla crema",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynrci",
-          "nota": "Scritto 'CROSTATA CREMA', abbreviato - probabile Crostata alla crema"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-07",
-      "servizio": "cena",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto del Ciliegio",
-          "stato": "match",
-          "matchId": "mo1xei4h6yo"
-        },
-        {
-          "portata": "primo",
-          "nome": "Lasagne con zucca gialla e scamorza",
-          "stato": "match",
-          "matchId": "mnsq9hynyof"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Verdure al forno",
-          "stato": "match",
-          "matchId": "mnsq9hync5b"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Torta di mele con crema di vin santo",
-          "stato": "match",
-          "matchId": "mnsq9hyn5co"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-08",
-      "servizio": "pranzo",
-      "prezzo": 35,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto del Ciliegio",
-          "stato": "match",
-          "matchId": "mo1xei4h6yo"
-        },
-        {
-          "portata": "primo",
-          "nome": "Lasagne con zucca gialla e scamorza",
-          "stato": "match",
-          "matchId": "mnsq9hynyof"
-        },
-        {
-          "portata": "primo",
-          "nome": "Straccetti al ragù bianco",
-          "stato": "incerto",
-          "suggestedMatchId": "mtsf39qhpou",
-          "nota": "Scritto 'STRACCETTI AL RAGU BIANCO', possibile corrispondenza con 'Straccetti al ragù bianco toscano' o esiste anche piatto generico 'Straccetti al ragù' (mo69nj18fdk) - verifica quale"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Stracotto di manzo",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynlgw",
-          "nota": "Scritto 'STRACOTTO DI MANZO', in lista esiste 'Stracotto toscano con salsa al Chianti' - verifica se è lo stesso piatto o nome diverso"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Verdure al forno",
-          "stato": "match",
-          "matchId": "mnsq9hync5b"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Crostata alla crema",
-          "stato": "match",
-          "matchId": "mnsq9hynrci"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-09",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto del Ciliegio",
-          "stato": "match",
-          "matchId": "mo1xei4h6yo"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pasta fresca al ragù toscano",
-          "stato": "match",
-          "matchId": "mo68pp64giu"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo al pepe rosa",
-          "stato": "match",
-          "matchId": "mnsq9hyn0ay"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-09",
-      "servizio": "cena",
-      "prezzo": 35,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto toscano",
-          "stato": "match",
-          "matchId": "mo68jqekj3x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pappardelle al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mnsq9hyns1x"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Salsiccia, costola, pollo, tagliata",
-          "stato": "incerto",
-          "suggestedMatchId": "mr86agr9v5h",
-          "nota": "Scritto 'SALSICCIA, COSTOLA, POLLO, TAGLIATA' probabile arrosto misto con questi ingredienti - verifica abbinamento esatto con uno degli 'Arrosto misto' in lista"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-10",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto del Ciliegio",
-          "stato": "match",
-          "matchId": "mo1xei4h6yo"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pasta fresca al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mo67h4xg40w"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate sabbiate",
-          "stato": "match",
-          "matchId": "mnsq9hynelb"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-10",
-      "servizio": "cena",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostone con cavolo nero e pancetta",
-          "stato": "match",
-          "matchId": "mnsq9hymtkv"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polpette della tradizione",
-          "stato": "match",
-          "matchId": "mnsq9hynyjk"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tonno del Chianti",
-          "stato": "match",
-          "matchId": "mnsq9hynmjr"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di pappa al pomodoro",
-          "stato": "match",
-          "matchId": "mnsq9hyno6u"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polenta ripiena con scamorza e salsiccia",
-          "stato": "match",
-          "matchId": "mnsq9hyn6l4"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici con salsiccia, zucca gialla e pecorino",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynm5u",
-          "nota": "Scritto 'PICI CON SALSICCIA, ZUCCA GIALLA E PECORINO' - in lista esiste 'Pasta con salsiccia, zucca e pecorino' (nome generico, non specifico 'Pici'), verifica se è lo stesso piatto"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Stracotto toscano con salsa al Chianti",
-          "stato": "match",
-          "matchId": "mnsq9hynlgw"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate sabbiate",
-          "stato": "match",
-          "matchId": "mnsq9hynelb"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Mousse di ricotta al cioccolato su granella di cantucci",
-          "stato": "match",
-          "matchId": "mnsq9hynj2g"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-11",
-      "servizio": "pranzo",
-      "prezzo": 34,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con ricotta, noci e miele",
-          "stato": "match",
-          "matchId": "mo1zvr87ez2"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con crema di ceci e scorza di limone",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynh2h",
-          "nota": "Scritto 'CROSTINO CREMA DI CECI E SC. DI LIMONE', abbreviazione interpretata come scorza di limone"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con prugna e guanciale",
-          "stato": "match",
-          "matchId": "mnsq9hyn5zs"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tonno del Chianti",
-          "stato": "match",
-          "matchId": "mnsq9hynmjr"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Cecina",
-          "stato": "match",
-          "matchId": "mnsq9hymuqe"
-        },
-        {
-          "portata": "primo",
-          "nome": "Straccetti con crema di porri, briciole di pane e guanciale croccante",
-          "stato": "incerto",
-          "suggestedMatchId": "mujyqw4dohy",
-          "nota": "Scritto 'STRACCETTI BRICIOLE, CREMA DI PORRI E GUANCIALE CROCC.' - probabile corrispondenza con piatto esistente, ordine ingredienti diverso"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Capocollo ripieno con salsiccia e noci",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynxg3",
-          "nota": "Scritto 'CAPOCOLLO RIPIENO SALSICCIA E NOCI', esistono varianti capocollo ripieno con diversi ingredienti aggiuntivi - verifica quale"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Sformato di verdure",
-          "stato": "match",
-          "matchId": "mnsq9hyn657"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    }
-  ]
+  "importPending": []
 }
