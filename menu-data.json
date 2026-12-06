@@ -11946,6 +11946,43 @@
       ]
     },
     {
+      "data": "2026-12-07",
+      "servizio": "cena",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto del Ciliegio",
+          "stato": "match",
+          "matchId": "mo1xei4h6yo"
+        },
+        {
+          "portata": "primo",
+          "nome": "Lasagne con zucca gialla e scamorza",
+          "stato": "match",
+          "matchId": "mnsq9hynyof"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Tagliata di manzo agli aromi",
+          "stato": "match",
+          "matchId": "mnsq9hyn4sj"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Verdure al forno",
+          "stato": "match",
+          "matchId": "mnsq9hync5b"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Torta di mele con crema di vin santo",
+          "stato": "match",
+          "matchId": "mnsq9hyn5co"
+        }
+      ]
+    },
+    {
       "data": "2026-12-08",
       "servizio": "pranzo",
       "prezzo": 35,
