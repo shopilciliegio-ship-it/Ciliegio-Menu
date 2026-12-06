@@ -99,13 +99,26 @@ let LETTURA_DIR = FOTO_DIR;
   else console.log('ATTENZIONE: raddrizzamento non riuscito, uso le foto originali. ' + (r.stderr || r.error || ''));
 }
 
-const imageBlocks = files.map(name => {
-  const data = fs.readFileSync(path.join(LETTURA_DIR, name));
-  return {
+// Le foto raddrizzate possono essere spezzate in 2 parti ("nome__1di2", "nome__2di2"): le mando
+// una dopo l'altra, ognuna con un'etichetta che dice a quale foto appartiene.
+const lettureFiles = fs.readdirSync(LETTURA_DIR).filter(n => MIME[path.extname(n).toLowerCase()]).sort();
+const imageBlocks = [];
+for (const name of lettureFiles) {
+  const m = name.match(/^(.*)__(\d)di(\d)(\.[^.]+)$/);
+  const mi = name.match(/^(.*)__0intera(\.[^.]+)$/);
+  const orig = m ? m[1] + m[4] : mi ? mi[1] + mi[2] : name;
+  const nFoto = files.indexOf(orig) + 1;
+  imageBlocks.push({ type: 'text', text: m
+    ? `Foto ${nFoto} — INGRANDIMENTO ${m[2]} DI ${m[3]} della stessa pagina qui sopra (solo per leggere meglio la scrittura; le due metà si sovrappongono, NON sono pagine diverse):`
+    : mi ? `Foto ${nFoto} — PAGINA INTERA (seguono due ingrandimenti della stessa pagina):`
+    : `Foto ${nFoto}:` });
+  imageBlocks.push({
     type: 'image',
-    source: { type: 'base64', media_type: MIME[path.extname(name).toLowerCase()], data: data.toString('base64') }
-  };
-});
+    source: { type: 'base64', media_type: MIME[path.extname(name).toLowerCase()], data: fs.readFileSync(path.join(LETTURA_DIR, name)).toString('base64') }
+  });
+}
+
+const PROVA = process.argv.includes('--prova');
 
 async function main() {
   const anthropic = new Anthropic({ apiKey });
@@ -127,7 +140,7 @@ async function main() {
       role: 'user',
       content: [
         ...imageBlocks,
-        { type: 'text', text: `Ecco l'elenco dei piatti già esistenti (id|portata|nome):\n\n${piattiList}\n\nTrascrivi i menù SITO dalle foto sopra seguendo tutte le regole date nel system prompt. Rispondi solo con l'array JSON.` }
+        { type: 'text', text: `Ecco l'elenco dei piatti già esistenti (id|portata|nome):\n\n${piattiList}\n\nAlcune foto sono precedute dall'etichetta "pagina intera" e seguite da due ingrandimenti della STESSA pagina: una pagina = un solo giorno/servizio, non mescolare mai il contenuto di pagine diverse. Trascrivi i menù SITO dalle foto sopra seguendo tutte le regole date nel system prompt. Rispondi solo con l'array JSON.` }
       ]
     }]
   });
@@ -173,6 +186,13 @@ async function main() {
     (d.piatti || []).forEach(p => { if (counts[p.stato] != null) counts[p.stato]++; });
     console.log(`  - ${d.data} ${d.servizio}: ${d.piatti.length} piatti (✅${counts.match} ❓${counts.incerto} 🆕${counts.nuovo}), prezzo €${d.prezzo}`);
   });
+
+  if (PROVA) {
+    const out = path.join(os.tmpdir(), 'prova-import-menu.json');
+    fs.writeFileSync(out, JSON.stringify({ omessi, days }, null, 2), 'utf8');
+    console.log('\nMODALITÀ PROVA: nulla scritto in menu-data.json. Risultato in ' + out);
+    return;
+  }
 
   menuData.importPending = menuData.importPending || [];
   for (const day of days) {
