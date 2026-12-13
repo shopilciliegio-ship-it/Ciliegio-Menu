@@ -12099,5 +12099,703 @@
     ]
   },
   "tavoli": {},
-  "importPending": []
+  "importPending": [
+    {
+      "data": "2026-12-14",
+      "servizio": "pranzo",
+      "prezzo": 48,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Selezione di salumi toscani",
+          "stato": "match",
+          "matchId": "mnsq9hynqk0",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese",
+          "stato": "match",
+          "matchId": "mws6xqnwqhg",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tonno del Chianti",
+          "stato": "match",
+          "matchId": "mnsq9hynmjr",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi Pecorini con Marmellata e/o Miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mo1w8xtm5r2",
+          "nota": "Scritto 'Selez. formaggi con miele o marm.' — Menù scritto per il gruppo Michelangelo, verifica se va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con crema di ceci e soppressata",
+          "stato": "match",
+          "matchId": "mnsq9hyn8jt",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "primo",
+          "nome": "Malfatti gratinati ricotta, spinaci e pecorino",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynyuo",
+          "nota": "Scritto 'Malfatti ricotta e spinaci al profumo di tartufo', assomiglia anche a Malfatti gratinati al profumo di tartufo — Menù scritto per il gruppo Michelangelo, verifica se va sul sito"
+        },
+        {
+          "portata": "primo",
+          "nome": "Tagliatelle al ragù di anatra",
+          "stato": "match",
+          "matchId": "mpl7xb8z619",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Filetto di manzo vestito al lardo",
+          "stato": "match",
+          "matchId": "mnsq9hynmp5",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Spinaci saltati con uvetta",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynfyz",
+          "nota": "Scritto solo 'Spinaci sautati', possibile corrispondenza — Menù scritto per il gruppo Michelangelo, verifica se va sul sito"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate sabbiate",
+          "stato": "match",
+          "matchId": "mnsq9hynelb",
+          "nota": "Menù scritto per il gruppo Michelangelo — verifica se va sul sito"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Tris di dolci della casa",
+          "stato": "match",
+          "matchId": "mnsq9hyn91y",
+          "nota": "Composto da Panna cotta, Torta della nonna, Mousse di ricotta al cioccolato — Menù scritto per il gruppo Michelangelo, verifica se va sul sito"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-14",
+      "servizio": "cena",
+      "prezzo": 35,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con gota, pecorino e miele",
+          "stato": "match",
+          "matchId": "mnsq9hynkaz"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese",
+          "stato": "match",
+          "matchId": "mws6xqnwqhg"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polpette della tradizione (cotte nel sugo)",
+          "stato": "match",
+          "matchId": "mnsq9hynyjk"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di stagione con crema al pecorino",
+          "stato": "match",
+          "matchId": "mq55n4fyfry"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polenta ripiena con scamorza e salsiccia",
+          "stato": "match",
+          "matchId": "mnsq9hyn6l4"
+        },
+        {
+          "portata": "primo",
+          "nome": "Risotto salsiccia e radicchio",
+          "stato": "match",
+          "matchId": "mvz1fblngkq"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pappardelle al ragù di cinghiale",
+          "stato": "match",
+          "matchId": "mnsq9hyns1x"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Filetto di maiale in crosta di pane",
+          "stato": "match",
+          "matchId": "mnsq9hyncpy"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate sabbiate",
+          "stato": "match",
+          "matchId": "mnsq9hynelb"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "servizio": "cena",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con ricotta, miele, pecorino, pere e granella di noci",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynsn7",
+          "nota": "Scritto 'Crostino pere, noci, miele e pecorino', molto simile"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Bruschetta all'olio nuovo",
+          "stato": "match",
+          "matchId": "mnsq9hymfrx"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi Pecorini con Marmellata e/o Miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mo1w8xtm5r2",
+          "nota": "Scritto 'Selez. formaggi con marmellata'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese alla senape",
+          "stato": "match",
+          "matchId": "mnsq9hymmle"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polenta ripiena con cavolo nero e pecorino",
+          "stato": "incerto",
+          "suggestedMatchId": "mokc8ptmc8k",
+          "nota": "Scritto 'Polenta ripiena cavolo nero (no pancetta)'"
+        },
+        {
+          "portata": "primo",
+          "nome": "Lasagne con zucca gialla e scamorza",
+          "stato": "match",
+          "matchId": "mnsq9hynyof"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Stracotto toscano con salsa al Chianti",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynlgw",
+          "nota": "Scritto solo 'Stracotto', probabile corrispondenza"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "servizio": "pranzo",
+      "prezzo": 34,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino nero",
+          "stato": "match",
+          "matchId": "mnsq9hyneqw"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Selezione di salumi toscani",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynqk0",
+          "nota": "Scritto 'Selez. affettati'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polpette della tradizione (cotte nel sugo)",
+          "stato": "match",
+          "matchId": "mnsq9hynyjk"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polenta ripiena con scamorza e salsiccia",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn6l4",
+          "nota": "Scritto 'Polenta ripiena salsiccia e scam.'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi misti",
+          "stato": "match",
+          "matchId": "mohaxdaa2wx"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici al ragù bianco",
+          "stato": "match",
+          "matchId": "mo1waims7of"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Tagliata di manzo agli aromi",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn4sj",
+          "nota": "Scritto solo 'Tagliata di manzo'"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Insalata mista",
+          "stato": "match",
+          "matchId": "mnsq9hynkgr"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-16",
+      "servizio": "cena",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino nero",
+          "stato": "match",
+          "matchId": "mnsq9hyneqw",
+          "nota": "Pagina con doppio blocco di antipasti (uno con etichetta Ambiente/Vegetariano, uno generico) — verifica quale menù va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con miele, pecorino, pere e noci",
+          "stato": "incerto",
+          "suggestedMatchId": "mtsf6egwmnf",
+          "nota": "Scritto 'Crostino pere sp./pecorino', potrebbe essere alternativa vegetariana — verifica se va sul sito"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Bruschetta all'olio nuovo",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hymfrx",
+          "nota": "Scritto 'Bruschetta all'olio...' parzialmente illeggibile"
+        },
+        {
+          "portata": "primo",
+          "nome": "⚠ MANCA IL RESTO DEL MENU",
+          "stato": "incerto",
+          "suggestedMatchId": null,
+          "nota": "La pagina del 16/12 cena (Foto 5) mostra solo un breve elenco di antipasti parziale in basso, tagliato dalla foto; non si vede il resto del menù (primo, secondo, contorno, dolce) né il prezzo finale esplicito per questo blocco"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "servizio": "pranzo",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Selezione di salumi toscani",
+          "stato": "match",
+          "matchId": "mnsq9hynqk0"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con fegatini di pollo, sale grosso e miele",
+          "stato": "match",
+          "matchId": "mnsq9hynyoo"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi misti",
+          "stato": "match",
+          "matchId": "mohaxdaa2wx"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di pappa al pomodoro",
+          "stato": "match",
+          "matchId": "mnsq9hyno6u"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polenta ripiena con scamorza e salsiccia",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn6l4",
+          "nota": "Scritto 'Polenta ripiena salsiccia e scamorza'"
+        },
+        {
+          "portata": "primo",
+          "nome": "Risotto salsiccia e radicchio",
+          "stato": "match",
+          "matchId": "mvz1fblngkq"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Filetto di maiale in crosta di pane",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyncpy",
+          "nota": "Scritto solo 'Filetto di maiale in crosta', senza 'di pane' esplicito"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate sabbiate",
+          "stato": "match",
+          "matchId": "mnsq9hynelb",
+          "nota": "C'è anche una nota 'x Carù patate senza pangrattato' per allergia individuale"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "servizio": "cena",
+      "prezzo": 35,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Bruschetta all'olio nuovo",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hymfrx",
+          "nota": "Scritto 'Bruschetta olio'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Insalata aromatica con legumi e verdure di stagione",
+          "stato": "match",
+          "matchId": "mnsq9hynqm1"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino nero",
+          "stato": "match",
+          "matchId": "mnsq9hyneqw"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con ricotta, noci e miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mo1zvr87ez2",
+          "nota": "Scritto 'Crostino con ricotta e gr. di noci e miele'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con crema di ceci e scorza di limone",
+          "stato": "match",
+          "matchId": "mnsq9hynh2h"
+        },
+        {
+          "portata": "primo",
+          "nome": "Lasagne con zucca gialla e scamorza",
+          "stato": "match",
+          "matchId": "mnsq9hynyof"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici al ragù bianco",
+          "stato": "match",
+          "matchId": "mo1waims7of",
+          "nota": "Entrambi i primi erano scritti esplicitamente"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Filetto di maiale in crosta di pane",
+          "stato": "match",
+          "matchId": "mnsq9hyncpy"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Mousse di ricotta al cioccolato su granella di cantucci",
+          "stato": "match",
+          "matchId": "mnsq9hynj2g"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-18",
+      "servizio": "pranzo",
+      "prezzo": 36,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese alla senape",
+          "stato": "match",
+          "matchId": "mnsq9hymmle"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di ribollita con anelli di cipolla",
+          "stato": "match",
+          "matchId": "mnsq9hyngse"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Mousse di ricotta ed erbe aromatiche",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn9ga",
+          "nota": "Scritto 'Mousse di ricotta alle erbette'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polpette della tradizione (cotte nel sugo)",
+          "stato": "match",
+          "matchId": "mnsq9hynyjk"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pappa al pomodoro",
+          "stato": "match",
+          "matchId": "mnsq9hynfpv",
+          "nota": "Scritto 'Cecina / Pappa al pomodoro', parola 'Cecina' sopra sembra riferirsi a sezione separata ma non chiara, verifica"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Cinghiale",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn885",
+          "nota": "Scritto 'Cinghiale in umido', potrebbe corrispondere a Cinghiale in umido (mtsf7ff4ggj)"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Cinghiale in umido",
+          "stato": "match",
+          "matchId": "mtsf7ff4ggj"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Tagliata di manzo al pepe rosa",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn0ay",
+          "nota": "Scritto 'Tagliata di manzo al pepe rosa'"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Insalata aromatica con legumi e verdure di stagione",
+          "stato": "match",
+          "matchId": "mnsq9hynqm1"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-18",
+      "servizio": "cena",
+      "prezzo": 35,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con prugna e guanciale",
+          "stato": "match",
+          "matchId": "mnsq9hyn5zs"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con il buristo",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynb4l",
+          "nota": "Scritto 'Affettati locali (Buristo?)' con punto interrogativo del cuoco stesso"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tonno del Chianti",
+          "stato": "match",
+          "matchId": "mnsq9hynmjr"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi Pecorini con Marmellata e/o Miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mo1w8xtm5r2",
+          "nota": "Scritto 'Formaggi pecorini'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di pappa al pomodoro",
+          "stato": "match",
+          "matchId": "mnsq9hyno6u"
+        },
+        {
+          "portata": "primo",
+          "nome": "Lasagne al ragù",
+          "stato": "match",
+          "matchId": "mnsq9hynlob"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pasta con crema di pecorino e guanciale croccante",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynitq",
+          "nota": "Scritto 'Tortiglioni crema di pecorino e guanciale', nome non corrisponde esattamente a nessun piatto con 'Tortiglioni'"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Peposo",
+          "stato": "match",
+          "matchId": "mnsq9hynxxp"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate sabbiate",
+          "stato": "match",
+          "matchId": "mnsq9hynelb"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67h4xg40w"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-19",
+      "servizio": "cena",
+      "prezzo": 38,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Crostino nero",
+          "stato": "match",
+          "matchId": "mnsq9hyneqw"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con gota, pecorino e miele",
+          "stato": "match",
+          "matchId": "mnsq9hynkaz"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese",
+          "stato": "match",
+          "matchId": "mws6xqnwqhg"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Formaggi misti",
+          "stato": "match",
+          "matchId": "mohaxdaa2wx"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di ribollita con anelli di cipolla",
+          "stato": "match",
+          "matchId": "mnsq9hyngse"
+        },
+        {
+          "portata": "primo",
+          "nome": "Gnocchi freschi",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynj45",
+          "nota": "Scritto 'Gnocchi guanciale e cipolla'"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici cacio e pepe",
+          "stato": "match",
+          "matchId": "mnsq9hyngl1"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Capocollo ripieno con salsiccia, pere e gorgonzola",
+          "stato": "match",
+          "matchId": "mnsq9hyn38r"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Crostata con ricotta, pinoli e uvetta",
+          "stato": "match",
+          "matchId": "mnsq9hyngxs"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-20",
+      "servizio": "cena",
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Selezione di salumi toscani",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynqk0",
+          "nota": "Scritto 'Affettati misti'"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino nero",
+          "stato": "match",
+          "matchId": "mnsq9hyneqw"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con cipolla e miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynnw1",
+          "nota": "Scritto 'Crostino cipolla e miele'"
+        },
+        {
+          "portata": "primo",
+          "nome": "⚠ MANCA IL RESTO DEL MENU",
+          "stato": "incerto",
+          "suggestedMatchId": null,
+          "nota": "Pagina del 20/12 cena (Foto 13): la pagina è segnata 'COMPLETO' per un evento (torneo calcio femminile, menù bimbi), ma in basso c'è un breve elenco di antipasti che sembra iniziare un menù separato, tagliato dalla foto; manca primo/secondo/contorno/dolce e il prezzo. Verifica se questo blocco è il menù del sito o parte dell'evento COMPLETO."
+        }
+      ]
+    }
+  ]
 }
