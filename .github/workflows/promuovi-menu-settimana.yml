@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       solo_sito:
-        description: "1 = non promuovere nulla, carica su Passweb le immagini gia' in immagini-sito/"
+        description: "(non piu' usato: Passweb spento, il sito legge da GitHub)"
         required: false
         default: ''
 
@@ -26,15 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Installa dipendenze (Playwright)
-        run: npm ci
-      - name: Installa Chromium per Playwright
-        run: npx playwright install --with-deps chromium
-      - name: Promuovi bozza pronta e pubblica (GitHub + sito live)
+      - name: Promuovi bozza pronta e pubblica su GitHub (il sito legge da qui)
         env:
-          PASSWEB_USER: ${{ secrets.PASSWEB_USER }}
-          PASSWEB_PASS: ${{ secrets.PASSWEB_PASS }}
-          PASSWEB_AUTH_JSON: ${{ secrets.PASSWEB_AUTH_JSON }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           SOLO_SITO: ${{ github.event.inputs.solo_sito }}
         run: node promuovi-settimana.js

@@ -3,7 +3,7 @@
 // Fa in automatico quello che Luca fa a mano col bat dopo aver generato i JPG in
 // "bozza prossima settimana" dall'app: sposta le immagini da immagini-sito-prossima/
 // (dove non le legge nessuno) a immagini-sito/ (letta da pubblica-stories.js e dal
-// sito ilciliegio.com), poi le carica anche su Passweb (sito live).
+// sito ilciliegio.com), che il sito (Playnet) e le stories leggono direttamente da GitHub. Niente piu' Passweb (spento 9/12/26).
 //
 // Gira SOLO se Luca ha cliccato "Segna come pronta" nell'app (manifest
 // immagini-sito-prossima/settimana.json con pronta:true) — altrimenti esce senza
@@ -79,9 +79,9 @@ function gitRun(cmd) {
 }
 
 async function main() {
-  const SOLO_SITO = process.env.SOLO_SITO === '1';
-  let manifest = { settimana: 'corrente (solo sito)' };
-  if (!SOLO_SITO) {
+  if (process.env.SOLO_SITO === '1') { log('Modalita solo_sito non piu\' necessaria: il sito legge da GitHub. Nessuna azione.'); return; }
+  let manifest;
+  {
   if (!fs.existsSync(MANIFEST_PATH)) {
     log('Nessuna bozza in attesa (manca immagini-sito-prossima/settimana.json) — nessuna azione.');
     return;
@@ -133,78 +133,21 @@ async function main() {
   log('✅ immagini-sito/ aggiornata e pubblicata su GitHub (le stories la leggono da qui).');
   }
 
-  // ── Caricamento sul sito live (Passweb) ──
-  const user = process.env.PASSWEB_USER, pass = process.env.PASSWEB_PASS, authJson = process.env.PASSWEB_AUTH_JSON;
-  if (!user || !pass) {
-    await inviaEmail(
-      '⚠️ Menù su GitHub OK, ma NON caricato sul sito',
-      `La settimana del ${manifest.settimana} è stata pubblicata su GitHub (immagini-sito/) — le stories la useranno.\n\nMa mancano i secret PASSWEB_USER/PASSWEB_PASS: NON ho caricato le immagini su ilciliegio.com. Carica a mano con "## 2 -Aggiorna Immagini Locali##.bat" oppure configura i secret nel repo.`
-    );
-    fail('mancano PASSWEB_USER/PASSWEB_PASS — sito NON aggiornato (GitHub sì).');
-  }
-  fs.writeFileSync(CREDS_PATH, JSON.stringify({ username: user, password: pass }), 'utf8');
-  if (authJson) fs.writeFileSync(AUTH_PATH, authJson, 'utf8');
-
-  const { chromium } = require('playwright');
-  const { ensureLoggedIn, openResourceManager, goToMenuFolder, goToMenuEngFolder, uploadOne, CANONICAL, IMG_DIR, AUTH_PATH: AUTH_PATH2 } = require('./carica-menu-sito.js');
-  const browser = await chromium.launch();
-  const risultati = [];
-  try {
-    const context = await browser.newContext(fs.existsSync(AUTH_PATH2) ? { storageState: AUTH_PATH2 } : {});
-    const page = await context.newPage();
-    await ensureLoggedIn(context, page);
-    await openResourceManager(page);
-
-    await goToMenuFolder(page);
-    log('=== CARICAMENTO ITALIANO (Menu) ===');
-    for (const [num, base] of Object.entries(CANONICAL)) {
-      const localFile = fs.readdirSync(IMG_DIR).find(f => f.startsWith(num + '-') && f.endsWith('.jpg') && !f.includes('-en'));
-      if (!localFile) { risultati.push({ num, skipped: true }); continue; }
-      const r = await uploadOne(page, path.join(IMG_DIR, localFile), base);
-      const ok = r.body && r.body.message && r.body.message.success;
-      log(`[${ok ? 'OK' : 'ERRORE'}] ${localFile} -> ${base}.jpg`);
-      risultati.push({ num, localFile, ok, body: r.body });
-    }
-
-    await goToMenuEngFolder(page);
-    log('=== CARICAMENTO INGLESE (Menu-Eng) ===');
-    for (const [num, base] of Object.entries(CANONICAL)) {
-      const target = base + '-en';
-      const localFile = fs.readdirSync(IMG_DIR).find(f => f.startsWith(num + '-') && f.endsWith('-en.jpg'));
-      if (!localFile) { risultati.push({ num, skipped: true }); continue; }
-      const r = await uploadOne(page, path.join(IMG_DIR, localFile), target);
-      const ok = r.body && r.body.message && r.body.message.success;
-      log(`[${ok ? 'OK' : 'ERRORE'}] ${localFile} -> ${target}.jpg`);
-      risultati.push({ num, localFile, ok, body: r.body });
-    }
-  } finally {
-    await browser.close();
-    // Pulizia credenziali dal filesystem del runner (best-effort, il runner è comunque effimero)
-    try { fs.unlinkSync(CREDS_PATH); } catch (e) {}
-  }
-
-  const falliti = risultati.filter(r => !r.ok && !r.skipped);
-  if (falliti.length) {
-    await inviaEmail(
-      '⚠️ Menù su GitHub OK, ma con errori sul sito',
-      `Settimana del ${manifest.settimana}: GitHub aggiornato correttamente. Sul sito ilciliegio.com ${falliti.length} immagine/i su ${risultati.length} NON caricate: ${falliti.map(f => f.num).join(', ')}.\n\nControlla e ricarica a mano quelle mancanti col bat.`
-    );
-    fail(`${falliti.length} immagini non caricate sul sito: ${falliti.map(f => f.num).join(', ')}`);
-  }
-
+  // Dal 9/12/26 il sito (www.ilciliegio.com su Playnet) legge i JPG direttamente da GitHub
+  // (immagini-sito/): niente piu' caricamento su Passweb, che e' stato spento.
   await inviaEmail(
     '✅ Menù della settimana pubblicato automaticamente',
-    `Settimana del ${manifest.settimana} pubblicata: GitHub (immagini-sito/, usata dalle stories) e sito ilciliegio.com aggiornati, tutte le ${risultati.length} immagini OK.`
+    `Settimana del ${manifest.settimana} pubblicata su GitHub (immagini-sito/): le stories e il sito ilciliegio.com leggono da li' (${manifest.chiavi ? manifest.chiavi.length : 'tutti i'} menù).`
   );
-  log('✅ Tutto fatto: GitHub e sito live aggiornati.');
+  log('✅ Tutto fatto: immagini-sito/ aggiornata su GitHub (sito e stories la leggono da qui).');
 }
 
 main().catch(async err => {
   console.error('❌ Errore:', err.message);
   process.exitCode = 1;
   try {
-    await inviaEmail('❌ Menù della settimana: pubblicazione sul sito NON riuscita', `Errore: ${err.message}
+    await inviaEmail('❌ Menù della settimana: pubblicazione NON riuscita', `Errore: ${err.message}
 
-Se nel log compare "Promuovo la bozza", GitHub (immagini-sito/ e stories) e' gia' aggiornato: manca solo il caricamento sul sito ilciliegio.com.`);
+Se nel log compare "Promuovo la bozza", immagini-sito/ su GitHub e' gia' aggiornata (sito e stories leggono da li'). Controlla il log del workflow.`);
   } catch (e) {}
 });
