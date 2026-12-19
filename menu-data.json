@@ -10948,6 +10948,33 @@
       "testoLibero": "",
       "prezzo": 38,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-20_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hynmjr",
+          "mnsq9hynyjk",
+          "mnsq9hynxmp",
+          "mnsq9hynkaz",
+          "mnsq9hyn3m5"
+        ],
+        "primo": [
+          "mnsq9hynyof",
+          "mp33p0xskfv"
+        ],
+        "secondo": [
+          "mnsq9hynalq"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 35,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -12005,6 +12032,12 @@
       "gruppi": []
     },
     "2026-12-06_cena": {
+      "gruppi": []
+    },
+    "2026-12-20_pranzo": {
+      "gruppi": []
+    },
+    "2026-12-20_cena": {
       "gruppi": []
     }
   },
