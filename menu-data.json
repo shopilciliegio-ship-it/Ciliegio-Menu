@@ -10975,6 +10975,52 @@
       "testoLibero": "",
       "prezzo": 35,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-21_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mnsq9hymtkv",
+          "mnsq9hyn3m5",
+          "mnsq9hynlhy",
+          "mnsq9hyngse"
+        ],
+        "primo": [
+          "mp33p0xskfv"
+        ],
+        "secondo": [
+          "mnsq9hyn38r"
+        ],
+        "contorno": [
+          "mnsq9hynelb"
+        ],
+        "dolce": [
+          "mnsq9hyn9xv"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 30,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-21_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [],
+        "primo": [
+          "mo1zx4sfwtk"
+        ],
+        "secondo": [
+          "mnsq9hyncpy"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -12395,108 +12441,6 @@
   "tavoli": {},
   "importPending": [
     {
-      "data": "2026-12-21",
-      "servizio": "pranzo",
-      "prezzo": 30,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostone con cavolo nero e pancetta",
-          "stato": "match",
-          "matchId": "mnsq9hymtkv"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostone con lenticchie e rigatino",
-          "stato": "match",
-          "matchId": "mnsq9hyn3m5"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostone con trippa e formaggio",
-          "stato": "match",
-          "matchId": "mnsq9hynlhy"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù di cortile",
-          "stato": "match",
-          "matchId": "mp33p0xskfv"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Capocollo ripieno con salsiccia e gorgonzola",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn38r",
-          "nota": "Scritto 'CAPOCOLLO RIPIENO CON SALSICCIA, TORBUTA DI GORGONZOLA' - probabile lettura 'torta di gorgonzola' o refuso per 'pere e gorgonzola' (piatto esistente). Verifica ingrediente esatto."
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate sabbiate",
-          "stato": "match",
-          "matchId": "mnsq9hynelb"
-        },
-        {
-          "portata": "primo",
-          "nome": "Zuppa inglese",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn9xv",
-          "nota": "Scritto 'ZUPPA INGLESE' ma sembra riferirsi al dolce omonimo nella lista; portata assegnata come dolce potrebbe essere più corretta, verifica posizione in menù."
-        }
-      ]
-    },
-    {
-      "data": "2026-12-21",
-      "servizio": "cena",
-      "prezzo": 38,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto per cinghialaio",
-          "stato": "nuovo",
-          "traduzione": "Mixed wild boar hunter's appetizer",
-          "nota": "Scritto 'ANTI'ASTO MISTO BAL CINGHIALE' - lettura incerta, forse 'Antipasto misto bel cinghiale' o simile, verifica testo originale."
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù",
-          "stato": "match",
-          "matchId": "mo1zx4sfwtk"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Filetto di maiale in crosta",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyncpy",
-          "nota": "Scritto 'FILETTO DI MAIALE IN CROSTA' potrebbe corrispondere a 'Filetto di maiale in crosta di pane' già esistente."
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Crostata alla crema",
-          "stato": "match",
-          "matchId": "mnsq9hynrci"
-        }
-      ]
-    },
-    {
       "data": "2026-12-22",
       "servizio": "cena",
       "prezzo": 35,
@@ -12516,22 +12460,17 @@
         },
         {
           "portata": "antipasto",
-          "nome": "Battuta di manzo",
-          "stato": "incerto",
+          "nome": "Battuta di manzo con maionese",
+          "stato": "match",
           "suggestedMatchId": "mws6xqnwqhg",
-          "nota": "Scritto solo 'BATTUTA DI MANZO' senza specifica di condimento, esistono varianti con maionese paprika/senape/aglio."
+          "nota": "Scritto solo 'BATTUTA DI MANZO' senza specifica di condimento, esistono varianti con maionese paprika/senape/aglio.",
+          "matchId": "mws6xqnwqhg"
         },
         {
           "portata": "antipasto",
           "nome": "Formaggi misti",
           "stato": "match",
           "matchId": "mohaxdaa2wx"
-        },
-        {
-          "portata": "primo",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
         },
         {
           "portata": "primo",
@@ -12546,13 +12485,6 @@
           "matchId": "mo1waims7of"
         },
         {
-          "portata": "secondo",
-          "nome": "Capocollo ripieno con salsiccia, pere e fonduta di pecorino",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn38r",
-          "nota": "Scritto 'CAPOCOLLO DI MAIALE CON SALSICCIA, PERE E FONDUTA DI PECORINO' - simile a piatto esistente 'con salsiccia, pere e gorgonzola' ma con fonduta di pecorino invece di gorgonzola, verifica."
-        },
-        {
           "portata": "contorno",
           "nome": "Patate arrosto",
           "stato": "match",
@@ -12563,6 +12495,12 @@
           "nome": "Crostata alla crema",
           "stato": "match",
           "matchId": "mnsq9hynrci"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Tortino di ribollita con anelli di cipolla",
+          "stato": "match",
+          "matchId": "mnsq9hyngse"
         }
       ]
     },
