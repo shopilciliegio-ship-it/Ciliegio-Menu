@@ -1973,6 +1973,13 @@
       "portata": "primo",
       "extra": 0,
       "note": ""
+    },
+    {
+      "id": "mxw4v1nhtry",
+      "nome": "Capocollo con salsiccia, pere e pecorino",
+      "portata": "secondo",
+      "extra": 0,
+      "note": ""
     }
   ],
   "menu": {
@@ -11021,6 +11028,108 @@
       "testoLibero": "",
       "prezzo": 32,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-22_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mnsq9hynkaz",
+          "mws6xqnwqhg",
+          "mohaxdaa2wx",
+          "mnsq9hyngse"
+        ],
+        "primo": [
+          "mwjclhz33mf",
+          "mo1waims7of"
+        ],
+        "secondo": [
+          "mxw4v1nhtry"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 35,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-23_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mo68jqekj3x"
+        ],
+        "primo": [
+          "mo699pdh68y"
+        ],
+        "secondo": [
+          "mo69j5b1uwp"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-22_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hymnw1",
+          "mo1w8xtm5r2",
+          "mnsq9hynkaz",
+          "mnsq9hymmle",
+          "mor13kgqgpi"
+        ],
+        "primo": [
+          "mo699pdh68y"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hyn657"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 32,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-26_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hynqk0",
+          "mohaxdaa2wx",
+          "mnsq9hyneqw",
+          "mnsq9hyngse",
+          "mor13kgqgpi"
+        ],
+        "primo": [
+          "mnsq9hynyof",
+          "mnsq9hyn18u"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 39,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -12370,7 +12479,8 @@
     "mxmfwjun5j5": "Sautéed Spinach",
     "mxmfwjuoz1b": "Ricotta and Spinach Malfatti with a Hint of Truffle",
     "mxmg0j2fh5b": "Polenta Stuffed with Black Cabbage",
-    "mxmg9vn2mhf": "Gnocchi with Guanciale and Onion"
+    "mxmg9vn2mhf": "Gnocchi with Guanciale and Onion",
+    "mxw4v1nhtry": "Pork neck with sausage, pears, and pecorino cheese"
   },
   "cartaDelGiorno": {
     "2026-05-31": [
@@ -12441,298 +12551,6 @@
   "tavoli": {},
   "importPending": [
     {
-      "data": "2026-12-22",
-      "servizio": "cena",
-      "prezzo": 35,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw",
-          "nota": "C'è anche menù separato per gruppo 'Siena Calcio Under 15' (menù ragazzi €20 con ragù bianco e antipasto) — quello è per il gruppo, non per il sito."
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con gota, pecorino e miele",
-          "stato": "match",
-          "matchId": "mnsq9hynkaz"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Battuta di manzo con maionese",
-          "stato": "match",
-          "suggestedMatchId": "mws6xqnwqhg",
-          "nota": "Scritto solo 'BATTUTA DI MANZO' senza specifica di condimento, esistono varianti con maionese paprika/senape/aglio.",
-          "matchId": "mws6xqnwqhg"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Formaggi misti",
-          "stato": "match",
-          "matchId": "mohaxdaa2wx"
-        },
-        {
-          "portata": "primo",
-          "nome": "Risotto zucca gialla e pecorino",
-          "stato": "match",
-          "matchId": "mwjclhz33mf"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù bianco",
-          "stato": "match",
-          "matchId": "mo1waims7of"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Crostata alla crema",
-          "stato": "match",
-          "matchId": "mnsq9hynrci"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-23",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Antipasto misto toscano",
-          "stato": "match",
-          "matchId": "mo68jqekj3x"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù di cinghiale",
-          "stato": "match",
-          "matchId": "mo699pdh68y"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Scamerita alla griglia",
-          "stato": "match",
-          "matchId": "mo69j5b1uwp"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-22",
-      "servizio": "pranzo",
-      "prezzo": 32,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostone con cipolla e miele",
-          "stato": "match",
-          "matchId": "mnsq9hymnw1"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tonno del Chianti",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynmjr",
-          "nota": "Scritto 'TONNINO DI STAGIONE' - lettura dubbia, potrebbe essere 'Tonno del Chianti' o un piatto diverso non in lista ('Tonnino di stagione')."
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Selezione di formaggi con miele e marmellata",
-          "stato": "incerto",
-          "suggestedMatchId": "mo1w8xtm5r2",
-          "nota": "Scritto 'SELEZIONE DI FORMAGGI CON MIELE E MARMELLATA' - simile a 'Formaggi Pecorini con Marmellata e/o Miele'."
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino con gota, pecorino e miele",
-          "stato": "match",
-          "matchId": "mnsq9hynkaz"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Battuta di manzo con maionese alla senape",
-          "stato": "match",
-          "matchId": "mnsq9hymmle"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù di cinghiale (briciole x vegetariani)",
-          "stato": "match",
-          "matchId": "mo699pdh68y",
-          "nota": "Per i vegetariani del gruppo CAO viene servito con briciole al posto del ragù - annotazione presente sulla pagina."
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Sformato di verdure",
-          "stato": "match",
-          "matchId": "mnsq9hyn657"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-25",
-      "servizio": "pranzo",
-      "prezzo": 55,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Cestino di Pasta sfoglia con trippa e formaggio",
-          "stato": "nuovo",
-          "traduzione": "Puff pastry basket with tripe and cheese"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tonno di Cappone su letto di verza viola marinata",
-          "stato": "nuovo",
-          "traduzione": "Capon 'tuna style' on bed of marinated purple savoy cabbage"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tartare di manzo con maionese ai capperi e granella di pane agli aromi",
-          "stato": "nuovo",
-          "traduzione": "Beef tartare with caper mayonnaise and herbed breadcrumbs"
-        },
-        {
-          "portata": "primo",
-          "nome": "Zuppa di cipolle gratinata",
-          "stato": "match",
-          "matchId": "mnsq9hynpqm",
-          "nota": "Scritto 'con pecorino romano', aggiunta rispetto al nome base in lista."
-        },
-        {
-          "portata": "primo",
-          "nome": "Tortelli ripieni con peposo e burro al timo",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn8fo",
-          "nota": "Esiste 'Tortelli ripieni' generico in lista; qui specificato con peposo e burro al timo, simile a 'Tortelli ripieni con stracotto e burro al timo' (mpv0k3ti2w3) ma ripieno diverso (peposo)."
-        },
-        {
-          "portata": "secondo",
-          "nome": "Collo Ripieno con castagne, salsiccia, riduzione di Vino Novello e gobbi",
-          "stato": "nuovo",
-          "traduzione": "Stuffed neck with chestnuts, sausage, Novello wine reduction and cardoons"
-        },
-        {
-          "portata": "secondo",
-          "nome": "Coniglio alla cacciatora con patate saporite",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynltk",
-          "nota": "Match su 'Coniglio alla cacciatora', ma qui specificato 'con patate saporite' come accompagnamento incluso."
-        },
-        {
-          "portata": "dolce",
-          "nome": "Torta della Nonna",
-          "stato": "match",
-          "matchId": "mnsq9hynr74"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-26",
-      "servizio": "pranzo",
-      "prezzo": 39,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Selezione affettati locali",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'SELEZIONE AFFETTATI LOCALI', simile a 'Selezione di salumi toscani'."
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Formaggi misti",
-          "stato": "match",
-          "matchId": "mohaxdaa2wx"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di ribollita con anelli di cipolla",
-          "stato": "match",
-          "matchId": "mnsq9hyngse"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di stagione",
-          "stato": "match",
-          "matchId": "mor13kgqgpi"
-        },
-        {
-          "portata": "primo",
-          "nome": "Lasagne con zucca gialla e scamorza",
-          "stato": "match",
-          "matchId": "mnsq9hynyof"
-        },
-        {
-          "portata": "primo",
-          "nome": "Tagliatelle al ragù toscano",
-          "stato": "incerto",
-          "suggestedMatchId": "mnsq9hyn18u",
-          "nota": "Scritto 'TAGLIATELLE RAGU TOSCANO' - in lista esiste 'Pappardelle al ragù toscano' e 'Tagliatelle al ragù' generico; verifica se corrisponde esattamente."
-        },
-        {
-          "portata": "secondo",
-          "nome": "Tagliata di manzo agli aromi",
-          "stato": "match",
-          "matchId": "mnsq9hyn4sj"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Crostata alla crema",
-          "stato": "match",
-          "matchId": "mnsq9hynrci"
-        }
-      ]
-    },
-    {
       "data": "2026-12-27",
       "servizio": "pranzo",
       "prezzo": 34,
@@ -12746,9 +12564,10 @@
         {
           "portata": "antipasto",
           "nome": "Selezione di salumi toscani",
-          "stato": "incerto",
+          "stato": "match",
           "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'AFFETTATI MISTI', simile a 'Selezione di salumi toscani'."
+          "nota": "Scritto 'AFFETTATI MISTI', simile a 'Selezione di salumi toscani'.",
+          "matchId": "mnsq9hynqk0"
         },
         {
           "portata": "antipasto",
@@ -12765,23 +12584,10 @@
         {
           "portata": "antipasto",
           "nome": "Polenta al forno con crema di lardo e formaggio",
-          "stato": "incerto",
+          "stato": "match",
           "suggestedMatchId": "mnsq9hynfoi",
-          "nota": "Scritto 'POLENTA AL FORNO CON LARDO E FORMAGGIO' - potrebbe corrispondere a 'Polenta al forno con crema di lardo e formaggio'."
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici all'anatra",
-          "stato": "incerto",
-          "suggestedMatchId": "mo1zvr87ez2",
-          "nota": "Scritto 'PICI ALL'ANATRA' - in lista esiste 'Pici al ragù di anatra' (mpv0uwpjzyu), probabile corrispondenza ma nome scritto abbreviato."
-        },
-        {
-          "portata": "secondo",
-          "nome": "Arrosto misto con costole, fegatelli, scamerita e pollo",
-          "stato": "incerto",
-          "suggestedMatchId": "mrth6apornh",
-          "nota": "Scritto 'ARROSTO COSTOLE, FEGATELLI, SCAMERITA E POLLO' - simile a varie combinazioni di arrosto misto esistenti, verifica se combinazione esatta già presente."
+          "nota": "Scritto 'POLENTA AL FORNO CON LARDO E FORMAGGIO' - potrebbe corrispondere a 'Polenta al forno con crema di lardo e formaggio'.",
+          "matchId": "mnsq9hynfoi"
         },
         {
           "portata": "contorno",
@@ -12794,6 +12600,12 @@
           "nome": "Dolce della casa",
           "stato": "match",
           "matchId": "mo67hzucqmt"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici al ragù di anatra",
+          "stato": "match",
+          "matchId": "mpv0uwpjzyu"
         }
       ]
     }
