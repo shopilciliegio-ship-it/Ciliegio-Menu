@@ -1980,6 +1980,13 @@
       "portata": "secondo",
       "extra": 0,
       "note": ""
+    },
+    {
+      "id": "mxw56k71iyr",
+      "nome": "Arrosto con costole, fegatelli, scamerita e pollo",
+      "portata": "secondo",
+      "extra": 0,
+      "note": ""
     }
   ],
   "menu": {
@@ -11130,6 +11137,85 @@
       "testoLibero": "",
       "prezzo": 39,
       "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-27_pranzo_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mnsq9hynqk0",
+          "mohaxdaa2wx",
+          "mor13kgqgpi",
+          "mnsq9hynfoi"
+        ],
+        "primo": [
+          "mpv0uwpjzyu"
+        ],
+        "secondo": [
+          "mxw56k71iyr"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 34,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-27_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hyneqw",
+          "mnsq9hynqk0",
+          "mohaxdaa2wx",
+          "mor13kgqgpi",
+          "mnsq9hynfoi"
+        ],
+        "primo": [
+          "mpv0uwpjzyu"
+        ],
+        "secondo": [
+          "mxw56k71iyr"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mo67hzucqmt"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 34,
+      "nomeSpecifico": "Menù del Sito"
+    },
+    "2026-12-26_cena_Menù del Sito": {
+      "piatti": {
+        "antipasto": [
+          "mnsq9hynqk0",
+          "mohaxdaa2wx",
+          "mnsq9hyneqw",
+          "mnsq9hyngse",
+          "mor13kgqgpi"
+        ],
+        "primo": [
+          "mnsq9hynyof",
+          "mnsq9hyn18u"
+        ],
+        "secondo": [
+          "mnsq9hyn4sj"
+        ],
+        "contorno": [
+          "mnsq9hynayz"
+        ],
+        "dolce": [
+          "mnsq9hynrci"
+        ]
+      },
+      "testoLibero": "",
+      "prezzo": 39,
+      "nomeSpecifico": "Menù del Sito"
     }
   },
   "prenotazioni": {
@@ -12194,6 +12280,18 @@
     },
     "2026-12-20_cena": {
       "gruppi": []
+    },
+    "2026-12-27_pranzo": {
+      "gruppi": []
+    },
+    "2026-12-27_cena": {
+      "gruppi": []
+    },
+    "2026-12-26_pranzo": {
+      "gruppi": []
+    },
+    "2026-12-26_cena": {
+      "gruppi": []
     }
   },
   "noteGiorno": {},
@@ -12480,7 +12578,8 @@
     "mxmfwjuoz1b": "Ricotta and Spinach Malfatti with a Hint of Truffle",
     "mxmg0j2fh5b": "Polenta Stuffed with Black Cabbage",
     "mxmg9vn2mhf": "Gnocchi with Guanciale and Onion",
-    "mxw4v1nhtry": "Pork neck with sausage, pears, and pecorino cheese"
+    "mxw4v1nhtry": "Pork neck with sausage, pears, and pecorino cheese",
+    "mxw56k71iyr": "Mixed roast with ribs, chicken livers, pork neck and chicken"
   },
   "cartaDelGiorno": {
     "2026-05-31": [
@@ -12549,65 +12648,5 @@
     ]
   },
   "tavoli": {},
-  "importPending": [
-    {
-      "data": "2026-12-27",
-      "servizio": "pranzo",
-      "prezzo": 34,
-      "piatti": [
-        {
-          "portata": "antipasto",
-          "nome": "Crostino nero",
-          "stato": "match",
-          "matchId": "mnsq9hyneqw"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Selezione di salumi toscani",
-          "stato": "match",
-          "suggestedMatchId": "mnsq9hynqk0",
-          "nota": "Scritto 'AFFETTATI MISTI', simile a 'Selezione di salumi toscani'.",
-          "matchId": "mnsq9hynqk0"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Formaggi misti",
-          "stato": "match",
-          "matchId": "mohaxdaa2wx"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Tortino di stagione",
-          "stato": "match",
-          "matchId": "mor13kgqgpi"
-        },
-        {
-          "portata": "antipasto",
-          "nome": "Polenta al forno con crema di lardo e formaggio",
-          "stato": "match",
-          "suggestedMatchId": "mnsq9hynfoi",
-          "nota": "Scritto 'POLENTA AL FORNO CON LARDO E FORMAGGIO' - potrebbe corrispondere a 'Polenta al forno con crema di lardo e formaggio'.",
-          "matchId": "mnsq9hynfoi"
-        },
-        {
-          "portata": "contorno",
-          "nome": "Patate arrosto",
-          "stato": "match",
-          "matchId": "mnsq9hynayz"
-        },
-        {
-          "portata": "dolce",
-          "nome": "Dolce della casa",
-          "stato": "match",
-          "matchId": "mo67hzucqmt"
-        },
-        {
-          "portata": "primo",
-          "nome": "Pici al ragù di anatra",
-          "stato": "match",
-          "matchId": "mpv0uwpjzyu"
-        }
-      ]
-    }
-  ]
+  "importPending": []
 }
