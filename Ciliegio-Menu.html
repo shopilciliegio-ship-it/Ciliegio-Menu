@@ -458,7 +458,7 @@ textarea{resize:vertical;min-height:72px}
       <button class="btn btn-ghost btn-sm" onclick="document.getElementById('imp').click()" style="padding:6px 16px">📂 Importa backup</button>
     </div>
 
-    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v112</div>
+    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v113</div>
   </div>
 </div>
 
@@ -789,7 +789,7 @@ textarea{resize:vertical;min-height:72px}
     <div class="modal-title">⏰ Menù in ritardo</div>
     <p class="text-muted mb-12" id="fuori-info"></p>
 
-    <p class="mb-12"><strong>1. Sito</strong> — crea le immagini di questa settimana e le mette subito online. I servizi senza menù escono come "AL COMPLETO".</p>
+    <p class="mb-12"><strong>1. Sito</strong> — crea le immagini di questa settimana e le mette subito online. I servizi senza menù escono come "AL COMPLETO" (chiusure e menù speciali già preparati restano).</p>
     <button class="btn btn-gold" id="fuori-sito-btn" onclick="fuoriPubblicaSito()">① Pubblica il menù sul sito</button>
 
     <p class="mb-12" style="margin-top:18px"><strong>2. Approva</strong> — nel Social Manager apri il post del lunedì di questa settimana e premi "✅ Approva questa settimana".</p>
@@ -3051,12 +3051,16 @@ function lunediDi(dateStr){
 // Copia un file da fallback-al-completo/ (immagini generiche "AL COMPLETO", committate nel repo,
 // nessun dato di clienti) a una cartella destinazione nello stesso repo, via GitHub Contents API
 // (GET del contenuto base64 + PUT nella destinazione — non serve scaricare/ricaricare dal browser).
-async function copiaFallbackGitHub(fname, cartellaDest){
+async function copiaFallbackGitHub(fname, cartellaDest, speciale){
   const cfg=getGhCfg();
   if(!cfg.tok||!cfg.own||!cfg.rep) return false;
   const headers={Authorization:`token ${cfg.tok}`,Accept:'application/vnd.github.v3+json'};
   try{
-    const rSrc=await fetch(`https://api.github.com/repos/${cfg.own}/${cfg.rep}/contents/fallback-al-completo/${encodeURIComponent(fname)}`,{headers});
+    // Immagine dedicata a quella data (chiusura, menù speciale) se c'è in chiusure/, altrimenti "al completo".
+    // Si ripiega solo se non esiste (404): un errore di rete non deve far uscire "al completo" su una chiusura.
+    const base=`https://api.github.com/repos/${cfg.own}/${cfg.rep}/contents`;
+    let rSrc=speciale?await fetch(`${base}/chiusure/${speciale}`,{headers}):null;
+    if(!rSrc||rSrc.status===404) rSrc=await fetch(`${base}/fallback-al-completo/${encodeURIComponent(fname)}`,{headers});
     if(!rSrc.ok) return false;
     const jSrc=await rSrc.json();
     let sha=null;
@@ -3090,8 +3094,8 @@ async function riempiMancantiConFallback(mondayStr, cartellaDest){
       if(DB.menu[key]) continue;
       const fname=getJPGFileName(dateStr,serv);
       const fnameEN=getJPGFileNameEN(dateStr,serv);
-      const okIt=await copiaFallbackGitHub(fname,cartellaDest);
-      const okEn=await copiaFallbackGitHub(fnameEN,cartellaDest);
+      const okIt=await copiaFallbackGitHub(fname,cartellaDest,`${dateStr}-${serv}.jpg`);
+      const okEn=await copiaFallbackGitHub(fnameEN,cartellaDest,`${dateStr}-${serv}-en.jpg`);
       if(okIt&&okEn) aggiunti++;
     }
   }
@@ -3186,7 +3190,7 @@ async function fuoriPubblicaSito(){
   const {lun,dom}=fuoriSettimana();
   const keys=getJPGKeys(lun,dom);
   if(!keys.length){ alert('Non c\'è nessun Menù del Sito per questa settimana: importali o inseriscili prima.'); return; }
-  if(!confirm(`Pubblico SUBITO sul sito ${keys.length} menù; gli altri ${14-keys.length} servizi escono come "AL COMPLETO". Procedo?`)) return;
+  if(!confirm(`Pubblico SUBITO sul sito ${keys.length} menù; gli altri ${14-keys.length} servizi escono come "AL COMPLETO" (salvo chiusure e menù speciali già preparati). Procedo?`)) return;
 
   const btn=document.getElementById('fuori-sito-btn');
   btn.disabled=true;
