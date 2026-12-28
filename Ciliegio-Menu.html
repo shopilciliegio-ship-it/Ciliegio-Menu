@@ -426,6 +426,13 @@ textarea{resize:vertical;min-height:72px}
           <span class="hcd">Crea le immagini dei menù del giorno da pubblicare online — 650×919 px, 300 dpi</span>
         </div>
       </div>
+      <div class="hcard-wide" onclick="apriFuoriOrario()">
+        <span class="hci">⏰</span>
+        <div class="hw-text">
+          <span class="hcl">Menù in ritardo (fuori orario)</span>
+          <span class="hcd">Menù non pronti per lunedì? Pubblica sito, post e stories adesso</span>
+        </div>
+      </div>
       <div class="hcard-wide" onclick="apriImportModal()">
         <span class="hci">📥</span>
         <div class="hw-text">
@@ -451,7 +458,7 @@ textarea{resize:vertical;min-height:72px}
       <button class="btn btn-ghost btn-sm" onclick="document.getElementById('imp').click()" style="padding:6px 16px">📂 Importa backup</button>
     </div>
 
-    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v111</div>
+    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v112</div>
   </div>
 </div>
 
@@ -772,6 +779,26 @@ textarea{resize:vertical;min-height:72px}
       <button class="btn btn-gold" id="jpg-start-btn" onclick="avviaGeneraJPG()">✦ Genera immagini</button>
       <button class="btn btn-ghost" onclick="closeOv('ov-jpg')">Annulla</button>
     </div>
+  </div>
+</div>
+
+<!-- ══ MODAL MENÙ FUORI ORARIO ══ -->
+<div id="ov-fuori" class="overlay hidden">
+  <div class="modal" style="max-width:620px;max-height:88vh;overflow-y:auto">
+    <button class="modal-close" onclick="closeOv('ov-fuori')">✕</button>
+    <div class="modal-title">⏰ Menù in ritardo</div>
+    <p class="text-muted mb-12" id="fuori-info"></p>
+
+    <p class="mb-12"><strong>1. Sito</strong> — crea le immagini di questa settimana e le mette subito online. I servizi senza menù escono come "AL COMPLETO".</p>
+    <button class="btn btn-gold" id="fuori-sito-btn" onclick="fuoriPubblicaSito()">① Pubblica il menù sul sito</button>
+
+    <p class="mb-12" style="margin-top:18px"><strong>2. Approva</strong> — nel Social Manager apri il post del lunedì di questa settimana e premi "✅ Approva questa settimana".</p>
+    <a class="btn btn-ghost" href="https://shopilciliegio-ship-it.github.io/CiliegioSocialMedia/CiliegioSocialMedia.html" target="_blank" rel="noopener">② Apri il Social Manager</a>
+
+    <p class="mb-12" style="margin-top:18px"><strong>3. Social</strong> — pubblica adesso il post Facebook + Instagram e le stories di oggi. Se la settimana non è approvata non esce nulla; quello che è già uscito non viene ripetuto.</p>
+    <button class="btn btn-gold" id="fuori-social-btn" onclick="fuoriPubblicaSocial()">③ Pubblica post e stories adesso</button>
+
+    <div id="fuori-stato" style="display:none;margin-top:16px;padding:10px 12px;border-radius:var(--r);background:var(--bg3);font-size:14px;line-height:1.5"></div>
   </div>
 </div>
 
@@ -3039,12 +3066,12 @@ async function copiaFallbackGitHub(fname, cartellaDest){
     }catch(e){}
     const body={message:`Al completo: ${fname}`,content:jSrc.content};
     if(sha) body.sha=sha;
-    await fetch(`https://api.github.com/repos/${cfg.own}/${cfg.rep}/contents/${cartellaDest}/${encodeURIComponent(fname)}`,{
+    const res=await fetch(`https://api.github.com/repos/${cfg.own}/${cfg.rep}/contents/${cartellaDest}/${encodeURIComponent(fname)}`,{
       method:'PUT',
       headers:{...headers,'Content-Type':'application/json'},
       body:JSON.stringify(body)
     });
-    return true;
+    return res.ok;
   }catch(e){ console.error('Errore copia fallback',fname,e); return false; }
 }
 
@@ -3065,7 +3092,7 @@ async function riempiMancantiConFallback(mondayStr, cartellaDest){
       const fnameEN=getJPGFileNameEN(dateStr,serv);
       const okIt=await copiaFallbackGitHub(fname,cartellaDest);
       const okEn=await copiaFallbackGitHub(fnameEN,cartellaDest);
-      if(okIt||okEn) aggiunti++;
+      if(okIt&&okEn) aggiunti++;
     }
   }
   return aggiunti;
@@ -3127,6 +3154,97 @@ async function segnaBozzaPronta(pronta){
   m.data.prontoIl=pronta?new Date().toISOString():null;
   await scriviManifestBozza(m.data, m.sha);
   aggiornaStatoBozzaProssima();
+}
+
+// ── Menù in ritardo (fuori orario): sito subito, poi post + stories lanciando i workflow social ──
+let fuoriSitoAlle=0;
+
+function fuoriSettimana(){
+  const n=new Date();
+  const oggi=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+  const lun=lunediDi(oggi);
+  const d=new Date(lun+'T12:00:00'); d.setDate(d.getDate()+6);
+  return {lun, dom:d.toISOString().slice(0,10)};
+}
+
+function fuoriStato(html){
+  const el=document.getElementById('fuori-stato');
+  el.style.display='block'; el.innerHTML=html;
+}
+
+function apriFuoriOrario(){
+  const {lun,dom}=fuoriSettimana();
+  const n=getJPGKeys(lun,dom).length;
+  document.getElementById('fuori-info').textContent=`Settimana dal ${lun.split('-').reverse().join('/')} al ${dom.split('-').reverse().join('/')}: ${n} menù inseriti su 14 servizi.`;
+  document.getElementById('fuori-stato').style.display='none';
+  openOv('ov-fuori');
+}
+
+async function fuoriPubblicaSito(){
+  const cfg=getGhCfg();
+  if(!cfg.tok||!cfg.own||!cfg.rep){ alert('GitHub non configurato su questo dispositivo (manca il token).'); return; }
+  const {lun,dom}=fuoriSettimana();
+  const keys=getJPGKeys(lun,dom);
+  if(!keys.length){ alert('Non c\'è nessun Menù del Sito per questa settimana: importali o inseriscili prima.'); return; }
+  if(!confirm(`Pubblico SUBITO sul sito ${keys.length} menù; gli altri ${14-keys.length} servizi escono come "AL COMPLETO". Procedo?`)) return;
+
+  const btn=document.getElementById('fuori-sito-btn');
+  btn.disabled=true;
+  const falliti=[];
+  try{
+    let fatti=0;
+    for(const mKey of keys){
+      const pk=parseKey(mKey);
+      for(const [render,fname] of [[renderMenuJPG,getJPGFileName(pk.data,pk.serv)],[renderMenuJPGEN,getJPGFileNameEN(pk.data,pk.serv)]]){
+        fuoriStato(`Carico ${fname} (${++fatti}/${keys.length*2})…`);
+        try{
+          const canvas=await render(mKey);
+          if(!canvas) throw new Error('immagine non creata');
+          await uploadJPGGitHub(setJPEGDPI(canvas.toDataURL('image/jpeg',0.92).split(',')[1],300),fname,'immagini-sito');
+        }catch(e){ console.error(mKey,e); falliti.push(fname); }
+      }
+    }
+    fuoriStato('Metto "AL COMPLETO" sui servizi senza menù…');
+    const attesi=14-new Set(keys.map(k=>{const pk=parseKey(k); return pk.data+'_'+pk.serv;})).size;
+    const messi=await riempiMancantiConFallback(lun,'immagini-sito');
+    if(messi<attesi) falliti.push(`${attesi-messi} immagini "al completo"`);
+
+    // Una bozza rimasta per QUESTA settimana bloccherebbe le stories: la tolgo.
+    const m=await leggiManifestBozza();
+    if(!falliti.length && m && m.data.settimana===lun){
+      const r=await fetch(`https://api.github.com/repos/${cfg.own}/${cfg.rep}/contents/immagini-sito-prossima/settimana.json`,{
+        method:'DELETE',
+        headers:{Authorization:`token ${cfg.tok}`,Accept:'application/vnd.github.v3+json','Content-Type':'application/json'},
+        body:JSON.stringify({message:`Bozza settimana ${lun}: rimossa (pubblicata fuori orario)`,sha:m.sha})
+      });
+      if(!r.ok) falliti.push('rimozione della vecchia bozza');
+    }
+    if(falliti.length) fuoriStato(`⚠️ Qualcosa non è andato: ${falliti.join(', ')}.<br>Premi di nuovo ① prima di passare ai social.`);
+    else { fuoriSitoAlle=Date.now(); fuoriStato('✅ Menù online sul sito. Ora approva la settimana (②) e dopo qualche minuto premi ③.'); }
+  }catch(e){ fuoriStato('⚠️ Errore: '+e.message); }
+  finally{ btn.disabled=false; }
+}
+
+async function fuoriPubblicaSocial(){
+  const cfg=getGhCfg();
+  if(!cfg.tok||!cfg.own){ alert('GitHub non configurato su questo dispositivo (manca il token).'); return; }
+  if(fuoriSitoAlle && Date.now()-fuoriSitoAlle<5*60000 && !confirm('Le immagini sono appena state caricate: GitHub può servire ancora quelle vecchie per qualche minuto. Meglio aspettare 5 minuti. Pubblico lo stesso?')) return;
+  if(!confirm('Pubblico ADESSO su Facebook e Instagram il post della settimana e le stories di oggi?\n\nIl sito deve essere già aggiornato (①) e la settimana approvata nel Social Manager (②).')) return;
+  const btn=document.getElementById('fuori-social-btn');
+  btn.disabled=true;
+  const esiti=[];
+  for(const [nome,wf] of [['Post Facebook + Instagram','pubblica-lunedi.yml'],['Stories di oggi','pubblica-stories.yml']]){
+    try{
+      const r=await fetch(`https://api.github.com/repos/${cfg.own}/CiliegioSocialMedia/actions/workflows/${wf}/dispatches`,{
+        method:'POST',
+        headers:{Authorization:`token ${cfg.tok}`,Accept:'application/vnd.github+json','Content-Type':'application/json'},
+        body:JSON.stringify({ref:'main',inputs:{dry_run:'false',force:'true'}})
+      });
+      esiti.push(r.status===204?`✅ ${nome}: avviato`:`⚠️ ${nome}: non avviato (HTTP ${r.status})`);
+    }catch(e){ esiti.push(`⚠️ ${nome}: ${e.message}`); }
+  }
+  fuoriStato(esiti.join('<br>')+`<br>Escono in un paio di minuti: controlla su Instagram. <a href="https://github.com/${cfg.own}/CiliegioSocialMedia/actions" target="_blank" rel="noopener" style="color:var(--gold)">Registro delle pubblicazioni</a>`);
+  btn.disabled=false;
 }
 
 // Avvia la generazione di tutti i JPG
