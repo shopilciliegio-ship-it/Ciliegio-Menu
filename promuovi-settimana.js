@@ -123,6 +123,7 @@ async function main() {
     fs.unlinkSync(path.join(STAGING_DIR, f));
   }
   fs.unlinkSync(MANIFEST_PATH);
+  fs.writeFileSync(path.join(LIVE_DIR, 'pubblicato.json'), JSON.stringify({ settimana: manifest.settimana, il: new Date().toISOString() }));
   bumpVersione();
 
   gitRun('git config user.name "ciliegio-menu-bot"');

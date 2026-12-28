@@ -458,7 +458,7 @@ textarea{resize:vertical;min-height:72px}
       <button class="btn btn-ghost btn-sm" onclick="document.getElementById('imp').click()" style="padding:6px 16px">📂 Importa backup</button>
     </div>
 
-    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v113</div>
+    <div style="text-align:center;font-size:13px;color:#666;letter-spacing:3px;margin-top:12px;font-family:'Cinzel',serif">v114</div>
   </div>
 </div>
 
@@ -795,7 +795,7 @@ textarea{resize:vertical;min-height:72px}
     <p class="mb-12" style="margin-top:18px"><strong>2. Approva</strong> — nel Social Manager apri il post del lunedì di questa settimana e premi "✅ Approva questa settimana".</p>
     <a class="btn btn-ghost" href="https://shopilciliegio-ship-it.github.io/CiliegioSocialMedia/CiliegioSocialMedia.html" target="_blank" rel="noopener">② Apri il Social Manager</a>
 
-    <p class="mb-12" style="margin-top:18px"><strong>3. Social</strong> — pubblica adesso il post Facebook + Instagram e le stories di oggi. Se la settimana non è approvata non esce nulla; quello che è già uscito non viene ripetuto.</p>
+    <p class="mb-12" style="margin-top:18px"><strong>3. Solo se serve</strong> — di norma ci pensa il Social Manager quando approvi. Da qui pubblichi adesso il post Facebook + Instagram e le stories di oggi. Se la settimana non è approvata non esce nulla; quello che è già uscito non viene ripetuto.</p>
     <button class="btn btn-gold" id="fuori-social-btn" onclick="fuoriPubblicaSocial()">③ Pubblica post e stories adesso</button>
 
     <div id="fuori-stato" style="display:none;margin-top:16px;padding:10px 12px;border-radius:var(--r);background:var(--bg3);font-size:14px;line-height:1.5"></div>
@@ -3223,8 +3223,13 @@ async function fuoriPubblicaSito(){
       });
       if(!r.ok) falliti.push('rimozione della vecchia bozza');
     }
+    // Segnaposto che il Social Manager legge per sapere che i menù di questa settimana sono online.
+    if(!falliti.length){
+      try{ await uploadJPGGitHub(btoa(JSON.stringify({settimana:lun,il:new Date().toISOString()})),'pubblicato.json','immagini-sito'); }
+      catch(e){ falliti.push('segnale per il Social Manager'); }
+    }
     if(falliti.length) fuoriStato(`⚠️ Qualcosa non è andato: ${falliti.join(', ')}.<br>Premi di nuovo ① prima di passare ai social.`);
-    else { fuoriSitoAlle=Date.now(); fuoriStato('✅ Menù online sul sito. Ora approva la settimana (②) e dopo qualche minuto premi ③.'); }
+    else { fuoriSitoAlle=Date.now(); fuoriStato('✅ Menù online sul sito. Ora approva la settimana (②): il Social Manager ti chiede se pubblicare subito e fa il resto.'); }
   }catch(e){ fuoriStato('⚠️ Errore: '+e.message); }
   finally{ btn.disabled=false; }
 }
