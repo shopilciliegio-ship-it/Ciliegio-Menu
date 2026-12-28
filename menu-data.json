@@ -12648,5 +12648,346 @@
     ]
   },
   "tavoli": {},
-  "importPending": []
+  "importPending": [
+    {
+      "data": "2026-12-28",
+      "servizio": "pranzo",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto del Ciliegio",
+          "stato": "match",
+          "matchId": "mo1xei4h6yo"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pasta fresca al ragù di anatra",
+          "stato": "match",
+          "matchId": "mqps9i0c302"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Scamerita alla griglia",
+          "stato": "match",
+          "matchId": "mo69j5b1uwp"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67hzucqmt"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "servizio": "pranzo",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto misto toscano",
+          "stato": "match",
+          "matchId": "mo68jqekj3x"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pasta fresca al ragù toscano",
+          "stato": "match",
+          "matchId": "mo68pp64giu"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Scamerita alla griglia",
+          "stato": "incerto",
+          "suggestedMatchId": "mo69j5b1uwp",
+          "nota": "Scritto 'Scamerita alla griglia' leggermente abbreviato come nelle foto precedenti, verifica corrispondenza."
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67hzucqmt"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-30",
+      "servizio": "pranzo",
+      "prezzo": 32,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Prosciutto",
+          "stato": "incerto",
+          "suggestedMatchId": "mo1yfczjr82",
+          "nota": "Elenco 'OVEST' scritto sotto l'intestazione a sinistra; nota accanto dice 'Menù SITO con Antipasto del Ciliegio' — questa riga (Prosciutto) è l'antipasto originale del menù OVEST, probabilmente da togliere perché sostituito. Verifica."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Cecina",
+          "stato": "match",
+          "matchId": "mnsq9hymuqe"
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con gota, pecorino e miele",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynkaz",
+          "nota": "Letto 'Crostino gota pecorino tiele/miele', parte del menù OVEST originale, probabilmente da togliere per la sostituzione SITO con Antipasto del Ciliegio. Verifica."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Fracetti cinghiale",
+          "stato": "incerto",
+          "suggestedMatchId": null,
+          "nota": "Scrittura poco chiara, forse 'Crostone/Fracetti al cinghiale'; parte del menù OVEST originale, probabilmente da togliere per la sostituzione SITO con Antipasto del Ciliegio. Verifica."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto del Ciliegio",
+          "stato": "match",
+          "matchId": "mo1xei4h6yo",
+          "nota": "Sostituzione indicata dalla nota 'Menù SITO con Antipasto del Ciliegio €32,00' — questo sostituisce le righe di antipasto scritte sopra nel menù OVEST."
+        },
+        {
+          "portata": "secondo",
+          "nome": "Tagliata di manzo",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn0ay",
+          "nota": "Letto 'agliata manzo', probabile abbreviazione di 'Tagliata di manzo', portata del menù OVEST originale."
+        },
+        {
+          "portata": "contorno",
+          "nome": "Verdure al forno",
+          "stato": "match",
+          "matchId": "mnsq9hync5b"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Torta con ricotta, pinoli e uvetta",
+          "stato": "match",
+          "matchId": "mohatliymxm"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-01",
+      "servizio": "pranzo",
+      "prezzo": 35,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto del Ciliegio",
+          "stato": "match",
+          "matchId": "mo1xei4h6yo",
+          "nota": "Letto come 'Antipasto Ciliegio'."
+        },
+        {
+          "portata": "primo",
+          "nome": "Pappardelle al ragù di cinghiale",
+          "stato": "match",
+          "matchId": "mnsq9hyns1x"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Filetto di maiale in crosta",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyncpy",
+          "nota": "Scritto 'Filetto di maiale in crosta' senza specificare 'di pane', possibile corrispondenza con piatto esistente 'Filetto di maiale in crosta di pane'."
+        },
+        {
+          "portata": "secondo",
+          "nome": "Peposo",
+          "stato": "match",
+          "matchId": "mnsq9hynxxp",
+          "nota": "Scritte entrambe le opzioni di secondo (Filetto di maiale in crosta e Peposo), probabilmente alternative."
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67hzucqmt"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-02",
+      "servizio": "pranzo",
+      "prezzo": 33,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto misto toscano",
+          "stato": "match",
+          "matchId": "mo68jqekj3x"
+        },
+        {
+          "portata": "primo",
+          "nome": "Pappardelle al ragù di cinghiale",
+          "stato": "match",
+          "matchId": "mnsq9hyns1x"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Stracotto al Chianti",
+          "stato": "match",
+          "matchId": "mnsq9hynlgw",
+          "nota": "Letto 'Stracotto al Chianti', corrisponde a 'Stracotto toscano con salsa al Chianti'."
+        },
+        {
+          "portata": "contorno",
+          "nome": "Tortino di stagione",
+          "stato": "incerto",
+          "suggestedMatchId": "mor13kgqgpi",
+          "nota": "Letto 'Tortino di stagione', in questa pagina compare dopo i secondi; potrebbe essere un antipasto/contorno misclassificato, verifica."
+        },
+        {
+          "portata": "dolce",
+          "nome": "Torta di mele con crema di vin santo",
+          "stato": "match",
+          "matchId": "mnsq9hyn5co",
+          "nota": "Letto 'Torta di mele con crema di vin santo'."
+        }
+      ]
+    },
+    {
+      "data": "2027-01-02",
+      "servizio": "cena",
+      "prezzo": 38,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Antipasto del Ciliegio",
+          "stato": "match",
+          "matchId": "mo1xei4h6yo"
+        },
+        {
+          "portata": "primo",
+          "nome": "Zuppa contadina con legumi e cereali",
+          "stato": "match",
+          "matchId": "mnsq9hyn1ka",
+          "nota": "Letto 'Zuppa contadina con legumi e cereali'."
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici al ragù toscano",
+          "stato": "match",
+          "matchId": "mohazkpebcj",
+          "nota": "Scritte due opzioni di primo (zuppa e pici), entrambe incluse."
+        },
+        {
+          "portata": "secondo",
+          "nome": "Tagliata di manzo al pepe rosa",
+          "stato": "match",
+          "matchId": "mnsq9hyn0ay"
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67hzucqmt"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-03",
+      "servizio": "pranzo",
+      "prezzo": 38,
+      "piatti": [
+        {
+          "portata": "antipasto",
+          "nome": "Selezione di salumi toscani",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynqk0",
+          "nota": "Letto 'Selezione dei salumi', corrisponde probabilmente a 'Selezione di salumi toscani'."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polpette al sugo",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hynyjk",
+          "nota": "Letto 'Polpette al sugo', corrisponde probabilmente a 'Polpette della tradizione (cotte nel sugo)'."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Battuta di manzo con maionese e senape",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hymmle",
+          "nota": "Letto 'Battuta di manzo con maionese senape', simile a 'Battuta di manzo con maionese alla senape'."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Crostino con capriolo e salsa verde",
+          "stato": "nuovo",
+          "traduzione": "Crostini with venison and green sauce",
+          "nota": "Scrittura poco chiara, letto 'Crostino con capriolo e salsa verde'; potrebbe essere 'con lampredotto e salsa verde', verifica."
+        },
+        {
+          "portata": "antipasto",
+          "nome": "Polenta con salsiccia e scamorza",
+          "stato": "incerto",
+          "suggestedMatchId": "mnsq9hyn6l4",
+          "nota": "Letto 'Polenta salsiccia e scamorza', simile a 'Polenta ripiena con scamorza e salsiccia'."
+        },
+        {
+          "portata": "primo",
+          "nome": "Risotto salsiccia e radicchio",
+          "stato": "incerto",
+          "suggestedMatchId": "mvz1fblngkq",
+          "nota": "Letto 'Risotto salsiccia e radicchio'."
+        },
+        {
+          "portata": "primo",
+          "nome": "Pici al ragù di cinghiale",
+          "stato": "match",
+          "matchId": "mo699pdh68y"
+        },
+        {
+          "portata": "secondo",
+          "nome": "Stracotto toscano con salsa al Chianti",
+          "stato": "match",
+          "matchId": "mnsq9hynlgw",
+          "nota": "Letto 'Stracotto'."
+        },
+        {
+          "portata": "contorno",
+          "nome": "Patate arrosto",
+          "stato": "match",
+          "matchId": "mnsq9hynayz"
+        },
+        {
+          "portata": "dolce",
+          "nome": "Dolce della casa",
+          "stato": "match",
+          "matchId": "mo67hzucqmt"
+        }
+      ]
+    }
+  ]
 }
